@@ -529,3 +529,126 @@ footer p {
         right: 1rem
     }
 }
+
+/* Semana 05 - Sobre a Câmara */
+.pagina-sobre h1 {
+    color: var(--azul);
+}
+
+#mensagem-visita {
+    background: #e2e9f6;
+    padding: 1rem;
+    border-radius: 8px;
+    margin: 1rem 0;
+}
+
+#locais {
+    display: grid;
+    gap: 1rem;
+    grid-template-columns: minmax(0, 1fr);
+    grid-template-areas: 'local1' 'local2' 'local3' 'local4' 'local5' 'local6' 'local7' 'local8';
+}
+
+.cartao-local {
+    display: grid;
+    grid-template-areas: 'titulo' 'foto' 'endereco' 'descricao' 'botao';
+    gap: .75rem;
+    padding: 1rem;
+    background: white;
+    border: 1px solid #dfe4ee;
+    border-radius: 12px;
+    min-width: 0;
+}
+
+.cartao-local h2 {
+    grid-area: titulo;
+    color: var(--azul);
+    font-size: 1.25rem;
+    margin: 0;
+}
+
+.cartao-local figure {
+    grid-area: foto;
+    margin: 0;
+    overflow: hidden;
+    border-radius: 8px;
+}
+
+.cartao-local img {
+    display: block;
+    width: 100%;
+    max-width: 300px;
+    height: auto;
+    aspect-ratio: 3 / 2;
+    object-fit: cover;
+}
+
+.cartao-local address {
+    grid-area: endereco;
+    font-style: normal;
+    font-weight: 700;
+}
+
+.cartao-local p {
+    grid-area: descricao;
+    margin: 0;
+}
+
+.cartao-local button {
+    grid-area: botao;
+    align-self: end;
+    background: var(--azul);
+    color: white;
+    border: 0;
+    border-radius: 7px;
+    padding: .7rem;
+    cursor: pointer;
+}
+
+.cartao-local button:hover {
+    background: #24549d;
+}
+
+#detalhes-local {
+    max-width: min(90vw, 540px);
+    border: 1px solid #dfe4ee;
+    border-radius: 12px;
+    padding: 1.5rem;
+    color: var(--texto);
+}
+
+#detalhes-local::backdrop {
+    background: #0008;
+}
+
+#locais .cartao-local:nth-child(1) {
+    grid-area: local1;
+}
+
+#locais .cartao-local:nth-child(2) {
+    grid-area: local2;
+}
+
+#locais .cartao-local:nth-child(3) {
+    grid-area: local3;
+}
+
+#locais .cartao-local:nth-child(4) {
+    grid-area: local4;
+}
+
+#locais .cartao-local:nth-child(5) {
+    grid-area: local5;
+}
+
+#locais .cartao-local:nth-child(6) {
+    grid-area: local6;
+}
+
+#locais .cartao-local:nth-child(7) {
+    grid-area: local7;
+}
+
+#locais .cartao-local:nth-child(8) {
+    grid-area: local8;
+}

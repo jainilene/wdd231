@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description"
+        content="Conheça oito pontos de interesse de São Luís e descubra a cultura, o turismo e o comércio da região.">
+    <meta name="author" content="Jainilene Nascimento">
+    <meta property="og:title" content="Sobre a Câmara | Space 1">
+    <meta property="og:description" content="Conheça São Luís, Maranhão.">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://jainilene.github.io/wdd231/camara/sobre.html">
+    <title>Sobre a Câmara | Space 1</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="estilos/telas-pequenas.css">
+    <link rel="stylesheet" href="estilos/telas-grandes.css">
+    <script type="module" src="scripts/sobre.js"></script>
+</head>
+
+<body>
+    <header class="cabecalho">
+        <div class="marca"><img src="../imagens/logo.svg" alt="Logotipo Space 1" width="64" height="64">
+            <div><strong>Space 1</strong><span>Câmara de Comércio</span></div>
+        </div>
+        <button id="ham-btn" class="hamburguer" type="button" aria-label="Abrir menu" aria-expanded="false"
+            aria-controls="nav-bar"></button>
+        <nav id="nav-bar" class="navegacao" aria-label="Navegação principal">
+            <ul>
+                <li><a href="index.html">Página Inicial</a></li>
+                <li><a href="diretorio.html" aria-current="page">Diretório</a></li>
+                <li><a href="associacao.html">Associe-se</a></li>
+                <li class="atual"><a href="sobre.html">Sobre</a></li>
+            </ul>
+        </nav>
+    </header>
+    <main class="pagina-sobre">
+        <h1>Conheça São Luís</h1>
+        <p>Descubra a cultura, as paisagens e as oportunidades de negócios da capital do Maranhão.</p>
+        <p id="mensagem-visita" role="status"></p>
+        <section id="locais" aria-label="Pontos de interesse de São Luís"></section>
+        <dialog id="detalhes-local" aria-labelledby="titulo-detalhes">
+            <h2 id="titulo-detalhes">Detalhes do local</h2>
+            <p></p>
+            <form method="dialog"><button>Fechar</button></form>
+        </dialog>
+    </main>
+    <footer>
+        <div id="dados-camara">
+            <p class="titulo-footer">Space 1 Câmara de Comércio</p>
+            <p>Rua 8 Quadra G, Alto do Calhau </p>
+            <p> São Luis (MA) </p>
+            <p> info@space1cc.org </p>
+            <p> (98) 99999-9999 </p>
+        </div>
+        <div id="redes-sociais">
+            <a href="https://github.com/jainilene/wdd231" target="_blank"><img src="../imagens/github.svg" alt="GitHub"
+                    width="16" height="16"></a>
+            <a href="https://www.linkedin.com/in/jainilene-nascimento-67155260/" target="_blank"><img
+                    src="../imagens/linkedin.svg" alt="LikedIn" width="16" height="16"></a>
+            <a href="https://www.facebook.com" target="_blank"><img src="../imagens/facebook.svg" alt="Facebook"
+                    width="16" height="16"></a>
+            <a href="https://x.com" target="_blank"><img src="../imagens/twitter-x.svg" alt="Twitter" width="16"
+                    height="16"></a>
+        </div>
+        <div id="dados-projeto">
+            <p class="titulo-footer">Projeto de Aula WDD231</p>
+            <p>Jainilene Nascimento</p>
+            <p>&copy; <span id="ano-atual"></span> Space 1 Câmara de Comércio</p>
+            <p>Última Modificação: <span id="ultima-modificacao"></span></p>
+        </div>
+    </footer>
+</body>
+
+</html>

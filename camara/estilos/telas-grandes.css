@@ -1,2 +1,42 @@
 /* Regras para telas maiores: a base é mobile-first. */
-@media(min-width:601px){.cabecalho .navegacao{display:block}}
+@media(min-width:601px) {
+    .cabecalho .navegacao {
+        display: block
+    }
+}
+
+/* Semana 05 - telas médias */
+@media (min-width: 641px) {
+    #locais {
+        grid-template-areas: 'local1' 'local2' 'local3' 'local4' 'local5' 'local6' 'local7' 'local8';
+    }
+
+    .cartao-local {
+        grid-template-columns: minmax(0, 300px) minmax(0, 1fr);
+        grid-template-areas: 'titulo titulo' 'foto endereco' 'foto descricao' 'foto botao';
+    }
+}
+
+@media (min-width: 641px) and (hover: hover) and (pointer: fine) {
+    .cartao-local img {
+        transition: filter .25s ease;
+    }
+
+    .cartao-local img:hover {
+        filter: brightness(1.15) saturate(1.2);
+    }
+}
+
+/* Semana 05 - telas grandes */
+@media (min-width: 1025px) {
+    #locais {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        grid-template-areas: 'local1 local2' 'local3 local4' 'local5 local6' 'local7 local8';
+    }
+
+    .cartao-local {
+        grid-template-columns: minmax(0, 1fr);
+        grid-template-areas: 'titulo' 'foto' 'endereco' 'descricao' 'botao';
+        grid-template-rows: auto auto auto 1fr auto;
+    }
+}
