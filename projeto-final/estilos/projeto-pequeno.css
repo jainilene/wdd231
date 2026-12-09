@@ -244,3 +244,453 @@ footer p {
     display: block;
     margin: 0 auto;
 }
+
+/* Estilos exclusivos do site do torneio */
+body.site header,
+body.site footer {
+    padding: 0;
+}
+
+body.site nav {
+    background: transparent;
+    padding: 0;
+    border: 0;
+}
+
+body.site section {
+    background: transparent;
+    padding: 0;
+    border: 0;
+    border-radius: 0;
+}
+
+body.site .cards {
+    grid-template-columns: minmax(0, 1fr);
+}
+
+body.site h3 {
+    margin-top: 1em;
+}
+
+body.site .eyebrow {
+    color: #08717D;
+}
+
+body.site {
+    --primary: #142d4e;
+    --secondary: #08717d;
+    --accent: #e9b949;
+    --bg: #f4f7fb;
+    --text: #263547;
+    --white: #fff
+}
+
+body.site * {
+    box-sizing: border-box
+}
+
+body.site {
+    margin: 0;
+    background: var(--bg);
+    color: var(--text);
+    font: 1rem/1.65 "Open Sans", sans-serif
+}
+
+body.site h1,
+body.site h2,
+body.site h3,
+body.site .brand,
+body.site button,
+body.site nav {
+    font-family: Montserrat, sans-serif
+}
+
+body.site h1,
+body.site h2,
+body.site h3 {
+    color: var(--primary);
+    line-height: 1.25
+}
+
+body.site h1 {
+    font-size: 2rem
+}
+
+body.site h2 {
+    font-size: 1.5rem
+}
+
+body.site a {
+    color: var(--secondary)
+}
+
+body.site a:focus-visible,
+body.site button:focus-visible,
+body.site input:focus-visible,
+body.site select:focus-visible,
+body.site summary:focus-visible {
+    outline: 3px solid #b15c00;
+    outline-offset: 3px
+}
+
+body.site .skip {
+    position: absolute;
+    left: 1rem;
+    top: -5rem;
+    background: white;
+    padding: .5rem;
+    z-index: 5
+}
+
+body.site .skip:focus {
+    top: 1rem
+}
+
+body.site header,
+body.site footer {
+    background: var(--primary);
+    color: white
+}
+
+body.site header a,
+body.site footer a {
+    color: white
+}
+
+body.site .header-inner {
+    max-width: 1100px;
+    margin: auto;
+    padding: 1rem;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: .5rem
+}
+
+body.site .brand {
+    display: flex;
+    align-items: center;
+    gap: .5rem;
+    text-decoration: none;
+    font-weight: 700;
+    font-size: 1rem
+}
+
+body.site .brand small {
+    display: block;
+    font-size: .72rem;
+    font-weight: 400
+}
+
+body.site #menu {
+    background: transparent;
+    color: white;
+    border: 1px solid white;
+    font-size: 1.4rem;
+    padding: .2rem .6rem
+}
+
+body.site nav {
+    display: none;
+    width: 100%
+}
+
+body.site nav.open {
+    display: flex;
+    flex-direction: column
+}
+
+body.site nav a {
+    padding: .7rem;
+    text-decoration: none
+}
+
+body.site nav a.active,
+body.site nav a[aria-current=page] {
+    background: var(--accent);
+    color: var(--primary);
+    font-weight: 700;
+    border-radius: 5px
+}
+
+body.site main {
+    max-width: 1100px;
+    margin: auto;
+    padding: 1rem
+}
+
+body.site section {
+    margin: 0 0 2rem
+}
+
+body.site .hero {
+    display: grid;
+    gap: 1rem;
+    align-items: center
+}
+
+body.site .hero img {
+    width: 100%;
+    height: auto;
+    border-radius: 1rem
+}
+
+body.site .eyebrow {
+    color: var(--secondary);
+    font-weight: 700;
+    font-size: .8rem;
+    letter-spacing: .08em
+}
+
+body.site .lead {
+    font-size: 1.15rem
+}
+
+body.site .button,
+body.site button.secondary,
+body.site a.secondary {
+    display: inline-block;
+    border: 0;
+    border-radius: .4rem;
+    background: var(--secondary);
+    color: white;
+    padding: .7rem 1rem;
+    text-decoration: none;
+    font-weight: 600;
+    cursor: pointer;
+    font-size: 1rem;
+    margin: .3rem 0
+}
+
+body.site .button.secondary,
+body.site button.secondary {
+    background: var(--accent);
+    color: var(--primary)
+}
+
+body.site button:disabled {
+    opacity: .55;
+    cursor: not-allowed
+}
+
+body.site .cards {
+    display: grid;
+    gap: 1rem;
+    margin: 1rem 0
+}
+
+body.site .cards article,
+body.site .registration,
+body.site details {
+    background: white;
+    border: 1px solid #cdd7e2;
+    border-radius: .6rem;
+    padding: 1rem
+}
+
+body.site .cards h3 {
+    margin-top: 0
+}
+
+body.site .highlight {
+    background: #e5eff4;
+    padding: 1rem;
+    border-radius: .7rem
+}
+
+body.site blockquote {
+    margin: 1rem 0;
+    border-left: 4px solid var(--secondary);
+    padding-left: 1rem
+}
+
+body.site .schedule li {
+    padding: .4rem
+}
+
+body.site details {
+    margin: .5rem 0
+}
+
+body.site summary {
+    cursor: pointer;
+    font-weight: 600
+}
+
+body.site label {
+    display: block;
+    font-weight: 600
+}
+
+body.site input,
+body.site select {
+    font: inherit;
+    max-width: 100%;
+    border: 1px solid #68788a;
+    border-radius: .3rem;
+    padding: .6rem;
+    background: white;
+    color: var(--text)
+}
+
+body.site input:not([type=radio]):not([type=checkbox]),
+body.site select {
+    width: 100%;
+    max-width: 28rem
+}
+
+body.site form {
+    display: grid;
+    gap: .6rem;
+    justify-items: start
+}
+
+body.site fieldset {
+    width: 100%;
+    min-width: 0;
+    border: 1px solid #68788a
+}
+
+body.site .choice {
+    font-weight: 400
+}
+
+body.site .choice input {
+    width: auto
+}
+
+body.site dialog {
+    width: min(92%, 500px);
+    max-height: 85vh;
+    overflow: auto;
+    border: 0;
+    border-radius: .8rem;
+    padding: 1.2rem;
+    color: var(--text)
+}
+
+body.site dialog::backdrop {
+    background: #142d4ebf
+}
+
+body.site .operations {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: .4rem
+}
+
+body.site .operations p {
+    margin: 0;
+    background: var(--bg);
+    padding: .4rem
+}
+
+body.site .question {
+    font-size: 2rem;
+    font-weight: 700;
+    color: var(--primary)
+}
+
+body.site footer {
+    text-align: center;
+    padding: 1rem;
+    font-size: .85rem
+}
+
+body.site dt {
+    font-weight: 700
+}
+
+body.site dd {
+    margin: 0 0 1rem;
+    overflow-wrap: anywhere
+}
+
+/* Página inicial — wireframe mobile */
+body.site .home h1 {
+    font-size: clamp(1.5rem, 4vw, 2.2rem);
+    margin: 0 0 1rem;
+}
+
+body.site .home .home-hero {
+    display: block;
+    position: relative;
+    margin-bottom: 1.5rem;
+}
+
+body.site .home-hero img {
+    display: block;
+    width: 100%;
+    height: auto;
+    border-radius: .6rem;
+}
+
+body.site .home-hero .hero-inscricao {
+    position: absolute;
+    right: .75rem;
+    bottom: .75rem;
+    margin: 0;
+    box-shadow: 0 2px 8px #142d4e55;
+}
+
+body.site .home .home-projeto,
+body.site .home .home-evento {
+    background: white;
+    padding: 1rem;
+    border-radius: .6rem;
+}
+
+body.site .home-projeto cite {
+    display: block;
+    font-size: .9rem;
+}
+
+body.site .home .evento-info article {
+    text-align: center;
+    background: var(--bg);
+}
+
+body.site .evento-info p {
+    margin: 0;
+}
+
+body.site .home-cta,
+body.site .home-links {
+    text-align: center;
+}
+
+body.site .home-cta .button {
+    width: min(100%, 320px);
+}
+
+body.site .home-footer .footer-icons {
+    display: flex;
+    justify-content: center;
+    gap: 1rem;
+    margin-bottom: .8rem;
+}
+
+body.site .footer-icons a {
+    display: grid;
+    place-items: center;
+    width: 44px;
+    height: 44px;
+    border: 1px solid white;
+    border-radius: 50%;
+}
+
+body.site .footer-icons svg {
+    width: 23px;
+    height: 23px;
+    fill: none;
+    stroke: currentColor;
+    stroke-width: 1.6;
+    stroke-linecap: round;
+    stroke-linejoin: round;
+}
+
+body.site nav a:hover {
+    background-color: var(--secondary);
+    color: var(--white);
+}

@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Prepare-se | Mentes Brilhantes</title>
+    <meta name="description" content="Estude 15 tabuadas, pratique multiplicação e acompanhe seu progresso.">
+    <meta name="author" content="Jainilene Nascimento">
+    <meta property="og:title" content="Prepare-se | Mentes Brilhantes">
+    <meta property="og:description" content="Estude 15 tabuadas, pratique multiplicação e acompanhe seu progresso.">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://jainilene.github.io/wdd231/final/prepare-se.html">
+    <meta property="og:image" content="https://jainilene.github.io/wdd231/final/images/og.png">
+    <meta property="og:image:alt" content="Mentes Brilhantes, torneio de matemática">
+    <link rel="icon" href="favicon.ico" type="image/svg+xml">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700&amp;family=Open+Sans:wght@400;600&amp;display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="estilos/projeto-pequeno.css">
+    <link rel="stylesheet" href="estilos/projeto-grande.css">
+    <script type="module" src="scripts/main.mjs"></script>
+    <script type="module" src="scripts/tabuadas.mjs"></script>
+</head>
+
+<body class="site">
+    <a class="skip" href="#conteudo">Ir ao conteúdo</a>
+    <header>
+        <div class="header-inner"><a class="brand" href="index.html"><img src="imagens/favicon.png" width="48"
+                    height="48" alt=""><span>Mentes Brilhantes<small>Torneio de Matemática</small></span></a><button
+                id="menu" aria-expanded="false" aria-controls="nav" aria-label="Abrir menu">☰</button>
+            <nav id="nav" aria-label="Navegação principal"><a href="index.html">Início</a><a href="torneio.html">O
+                    Torneio</a><a href="prepare-se.html" aria-current="page">Prepare-se</a><a
+                    href="inscricao.html">Inscrição</a></nav>
+        </div>
+    </header>
+    <main id="conteudo">
+        <h1>Prepare-se</h1>
+        <p class="lead">Grandes conquistas começam com pequenos esforços.</p>
+        <section>
+            <h2>Biblioteca de tabuadas</h2><label for="filtro">Nível de dificuldade</label><select id="filtro">
+                <option value="todos">Todos</option>
+                <option>Básico</option>
+                <option>Intermediário</option>
+                <option>Avançado</option>
+            </select>
+            <p id="status" role="status">Carregando tabuadas…</p>
+            <div id="tabuadas" class="cards"></div>
+        </section>
+        <dialog id="modal" aria-labelledby="modal-titulo">
+            <h2 id="modal-titulo"></h2>
+            <div id="operacoes" class="operations"></div><button id="estudada" class="button">Marcar como
+                estudada</button>
+            <form method="dialog"><button class="secondary">Fechar</button></form>
+        </dialog>
+        <section>
+            <h2>Estratégias de aprendizagem</h2>
+            <p>Use a propriedade comutativa (7 × 8 = 8 × 7), a decomposição (7 × 8 = 5 × 8 + 2 × 8) e a multiplicação
+                por 10 para facilitar o cálculo mental.</p>
+        </section>
+        <section class="highlight">
+            <h2>Treinamento interativo</h2><label for="nivel">Nível</label><select id="nivel">
+                <option>Básico</option>
+                <option>Intermediário</option>
+                <option>Avançado</option>
+            </select>
+            <p id="pergunta" class="question"></p>
+            <form id="quiz"><label for="resposta">Sua resposta</label><input id="resposta" type="number" required
+                    min="0" step="1"><button class="button" id="verificar">Verificar</button></form>
+            <p id="feedback" role="status"></p><button id="proxima" class="secondary" disabled>Próxima pergunta</button>
+        </section>
+        <section>
+            <h2>Meu progresso</h2>
+            <p id="progresso" role="status"></p><button id="limpar" class="secondary">Zerar progresso</button>
+            <p>Os resultados ficam apenas neste navegador.</p>
+        </section>
+        <section>
+            <h2>Plano de estudos de sete dias</h2>
+            <ol>
+                <li>Tabuadas de 1 a 5</li>
+                <li>Tabuadas de 6 a 8</li>
+                <li>Tabuadas de 9 e 10</li>
+                <li>Tabuadas de 11 a 15</li>
+                <li>Fatores desconhecidos</li>
+                <li>Problemas de multiplicação</li>
+                <li>Revisão geral</li>
+            </ol>
+        </section>
+    </main>
+    <footer>
+        <p>© <span id="ano">2026</span> Mentes Brilhantes · Jainilene Nascimento</p>
+        <p><a href="atribuicoes.html">Atribuições</a> · <span id="video">Vídeo acadêmico: ainda não publicado</span></p>
+        <p id="modificado"></p>
+    </footer>
+</body>
+
+</html>

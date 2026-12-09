@@ -1,0 +1,70 @@
+/* Layout desktop do torneio */
+@media (min-width: 700px) {
+    body.site .header-inner {
+        flex-wrap: nowrap
+    }
+
+    body.site #menu {
+        display: none
+    }
+
+    body.site nav,
+    body.site nav.open {
+        display: flex;
+        flex-direction: row;
+        justify-content: flex-end;
+        width: auto;
+        gap: .2rem
+    }
+
+    body.site main {
+        padding: 2rem
+    }
+
+    body.site .hero {
+        grid-template-columns: 1fr 1fr;
+        gap: 2rem
+    }
+
+    body.site .hero h1 {
+        font-size: 2.7rem
+    }
+
+    body.site .cards {
+        grid-template-columns: repeat(3, minmax(0, 1fr))
+    }
+
+    body.site .highlight {
+        padding: 2rem
+    }
+
+    body.site .registration {
+        max-width: 650px;
+        padding: 2rem
+    }
+}
+
+/* Página inicial — wireframe desktop */
+@media (min-width: 700px) {
+    body.site .home .home-hero img {
+        aspect-ratio: 3 / 1;
+        object-fit: cover;
+    }
+
+    body.site .home-hero .hero-inscricao {
+        display: none;
+    }
+
+    body.site .home .home-projeto,
+    body.site .home .home-evento {
+        padding: 1.5rem;
+    }
+
+    body.site .home .evento-info {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+    }
+
+    body.site .header-inner {
+        flex-wrap: wrap;
+    }
+}

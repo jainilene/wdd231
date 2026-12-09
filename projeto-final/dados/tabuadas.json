@@ -1,0 +1,737 @@
+[
+  {
+    "numero": 1,
+    "titulo": "Tabuada do 1",
+    "nivel": "Básico",
+    "quantidade": 10,
+    "descricao": "Pratique a multiplicação por 1.",
+    "operacoes": [
+      {
+        "fator": 1,
+        "resultado": 1
+      },
+      {
+        "fator": 2,
+        "resultado": 2
+      },
+      {
+        "fator": 3,
+        "resultado": 3
+      },
+      {
+        "fator": 4,
+        "resultado": 4
+      },
+      {
+        "fator": 5,
+        "resultado": 5
+      },
+      {
+        "fator": 6,
+        "resultado": 6
+      },
+      {
+        "fator": 7,
+        "resultado": 7
+      },
+      {
+        "fator": 8,
+        "resultado": 8
+      },
+      {
+        "fator": 9,
+        "resultado": 9
+      },
+      {
+        "fator": 10,
+        "resultado": 10
+      }
+    ]
+  },
+  {
+    "numero": 2,
+    "titulo": "Tabuada do 2",
+    "nivel": "Básico",
+    "quantidade": 10,
+    "descricao": "Pratique a multiplicação por 2.",
+    "operacoes": [
+      {
+        "fator": 1,
+        "resultado": 2
+      },
+      {
+        "fator": 2,
+        "resultado": 4
+      },
+      {
+        "fator": 3,
+        "resultado": 6
+      },
+      {
+        "fator": 4,
+        "resultado": 8
+      },
+      {
+        "fator": 5,
+        "resultado": 10
+      },
+      {
+        "fator": 6,
+        "resultado": 12
+      },
+      {
+        "fator": 7,
+        "resultado": 14
+      },
+      {
+        "fator": 8,
+        "resultado": 16
+      },
+      {
+        "fator": 9,
+        "resultado": 18
+      },
+      {
+        "fator": 10,
+        "resultado": 20
+      }
+    ]
+  },
+  {
+    "numero": 3,
+    "titulo": "Tabuada do 3",
+    "nivel": "Básico",
+    "quantidade": 10,
+    "descricao": "Pratique a multiplicação por 3.",
+    "operacoes": [
+      {
+        "fator": 1,
+        "resultado": 3
+      },
+      {
+        "fator": 2,
+        "resultado": 6
+      },
+      {
+        "fator": 3,
+        "resultado": 9
+      },
+      {
+        "fator": 4,
+        "resultado": 12
+      },
+      {
+        "fator": 5,
+        "resultado": 15
+      },
+      {
+        "fator": 6,
+        "resultado": 18
+      },
+      {
+        "fator": 7,
+        "resultado": 21
+      },
+      {
+        "fator": 8,
+        "resultado": 24
+      },
+      {
+        "fator": 9,
+        "resultado": 27
+      },
+      {
+        "fator": 10,
+        "resultado": 30
+      }
+    ]
+  },
+  {
+    "numero": 4,
+    "titulo": "Tabuada do 4",
+    "nivel": "Básico",
+    "quantidade": 10,
+    "descricao": "Pratique a multiplicação por 4.",
+    "operacoes": [
+      {
+        "fator": 1,
+        "resultado": 4
+      },
+      {
+        "fator": 2,
+        "resultado": 8
+      },
+      {
+        "fator": 3,
+        "resultado": 12
+      },
+      {
+        "fator": 4,
+        "resultado": 16
+      },
+      {
+        "fator": 5,
+        "resultado": 20
+      },
+      {
+        "fator": 6,
+        "resultado": 24
+      },
+      {
+        "fator": 7,
+        "resultado": 28
+      },
+      {
+        "fator": 8,
+        "resultado": 32
+      },
+      {
+        "fator": 9,
+        "resultado": 36
+      },
+      {
+        "fator": 10,
+        "resultado": 40
+      }
+    ]
+  },
+  {
+    "numero": 5,
+    "titulo": "Tabuada do 5",
+    "nivel": "Básico",
+    "quantidade": 10,
+    "descricao": "Pratique a multiplicação por 5.",
+    "operacoes": [
+      {
+        "fator": 1,
+        "resultado": 5
+      },
+      {
+        "fator": 2,
+        "resultado": 10
+      },
+      {
+        "fator": 3,
+        "resultado": 15
+      },
+      {
+        "fator": 4,
+        "resultado": 20
+      },
+      {
+        "fator": 5,
+        "resultado": 25
+      },
+      {
+        "fator": 6,
+        "resultado": 30
+      },
+      {
+        "fator": 7,
+        "resultado": 35
+      },
+      {
+        "fator": 8,
+        "resultado": 40
+      },
+      {
+        "fator": 9,
+        "resultado": 45
+      },
+      {
+        "fator": 10,
+        "resultado": 50
+      }
+    ]
+  },
+  {
+    "numero": 6,
+    "titulo": "Tabuada do 6",
+    "nivel": "Intermediário",
+    "quantidade": 10,
+    "descricao": "Pratique a multiplicação por 6.",
+    "operacoes": [
+      {
+        "fator": 1,
+        "resultado": 6
+      },
+      {
+        "fator": 2,
+        "resultado": 12
+      },
+      {
+        "fator": 3,
+        "resultado": 18
+      },
+      {
+        "fator": 4,
+        "resultado": 24
+      },
+      {
+        "fator": 5,
+        "resultado": 30
+      },
+      {
+        "fator": 6,
+        "resultado": 36
+      },
+      {
+        "fator": 7,
+        "resultado": 42
+      },
+      {
+        "fator": 8,
+        "resultado": 48
+      },
+      {
+        "fator": 9,
+        "resultado": 54
+      },
+      {
+        "fator": 10,
+        "resultado": 60
+      }
+    ]
+  },
+  {
+    "numero": 7,
+    "titulo": "Tabuada do 7",
+    "nivel": "Intermediário",
+    "quantidade": 10,
+    "descricao": "Pratique a multiplicação por 7.",
+    "operacoes": [
+      {
+        "fator": 1,
+        "resultado": 7
+      },
+      {
+        "fator": 2,
+        "resultado": 14
+      },
+      {
+        "fator": 3,
+        "resultado": 21
+      },
+      {
+        "fator": 4,
+        "resultado": 28
+      },
+      {
+        "fator": 5,
+        "resultado": 35
+      },
+      {
+        "fator": 6,
+        "resultado": 42
+      },
+      {
+        "fator": 7,
+        "resultado": 49
+      },
+      {
+        "fator": 8,
+        "resultado": 56
+      },
+      {
+        "fator": 9,
+        "resultado": 63
+      },
+      {
+        "fator": 10,
+        "resultado": 70
+      }
+    ]
+  },
+  {
+    "numero": 8,
+    "titulo": "Tabuada do 8",
+    "nivel": "Intermediário",
+    "quantidade": 10,
+    "descricao": "Pratique a multiplicação por 8.",
+    "operacoes": [
+      {
+        "fator": 1,
+        "resultado": 8
+      },
+      {
+        "fator": 2,
+        "resultado": 16
+      },
+      {
+        "fator": 3,
+        "resultado": 24
+      },
+      {
+        "fator": 4,
+        "resultado": 32
+      },
+      {
+        "fator": 5,
+        "resultado": 40
+      },
+      {
+        "fator": 6,
+        "resultado": 48
+      },
+      {
+        "fator": 7,
+        "resultado": 56
+      },
+      {
+        "fator": 8,
+        "resultado": 64
+      },
+      {
+        "fator": 9,
+        "resultado": 72
+      },
+      {
+        "fator": 10,
+        "resultado": 80
+      }
+    ]
+  },
+  {
+    "numero": 9,
+    "titulo": "Tabuada do 9",
+    "nivel": "Intermediário",
+    "quantidade": 10,
+    "descricao": "Pratique a multiplicação por 9.",
+    "operacoes": [
+      {
+        "fator": 1,
+        "resultado": 9
+      },
+      {
+        "fator": 2,
+        "resultado": 18
+      },
+      {
+        "fator": 3,
+        "resultado": 27
+      },
+      {
+        "fator": 4,
+        "resultado": 36
+      },
+      {
+        "fator": 5,
+        "resultado": 45
+      },
+      {
+        "fator": 6,
+        "resultado": 54
+      },
+      {
+        "fator": 7,
+        "resultado": 63
+      },
+      {
+        "fator": 8,
+        "resultado": 72
+      },
+      {
+        "fator": 9,
+        "resultado": 81
+      },
+      {
+        "fator": 10,
+        "resultado": 90
+      }
+    ]
+  },
+  {
+    "numero": 10,
+    "titulo": "Tabuada do 10",
+    "nivel": "Intermediário",
+    "quantidade": 10,
+    "descricao": "Pratique a multiplicação por 10.",
+    "operacoes": [
+      {
+        "fator": 1,
+        "resultado": 10
+      },
+      {
+        "fator": 2,
+        "resultado": 20
+      },
+      {
+        "fator": 3,
+        "resultado": 30
+      },
+      {
+        "fator": 4,
+        "resultado": 40
+      },
+      {
+        "fator": 5,
+        "resultado": 50
+      },
+      {
+        "fator": 6,
+        "resultado": 60
+      },
+      {
+        "fator": 7,
+        "resultado": 70
+      },
+      {
+        "fator": 8,
+        "resultado": 80
+      },
+      {
+        "fator": 9,
+        "resultado": 90
+      },
+      {
+        "fator": 10,
+        "resultado": 100
+      }
+    ]
+  },
+  {
+    "numero": 11,
+    "titulo": "Tabuada do 11",
+    "nivel": "Avançado",
+    "quantidade": 10,
+    "descricao": "Pratique a multiplicação por 11.",
+    "operacoes": [
+      {
+        "fator": 1,
+        "resultado": 11
+      },
+      {
+        "fator": 2,
+        "resultado": 22
+      },
+      {
+        "fator": 3,
+        "resultado": 33
+      },
+      {
+        "fator": 4,
+        "resultado": 44
+      },
+      {
+        "fator": 5,
+        "resultado": 55
+      },
+      {
+        "fator": 6,
+        "resultado": 66
+      },
+      {
+        "fator": 7,
+        "resultado": 77
+      },
+      {
+        "fator": 8,
+        "resultado": 88
+      },
+      {
+        "fator": 9,
+        "resultado": 99
+      },
+      {
+        "fator": 10,
+        "resultado": 110
+      }
+    ]
+  },
+  {
+    "numero": 12,
+    "titulo": "Tabuada do 12",
+    "nivel": "Avançado",
+    "quantidade": 10,
+    "descricao": "Pratique a multiplicação por 12.",
+    "operacoes": [
+      {
+        "fator": 1,
+        "resultado": 12
+      },
+      {
+        "fator": 2,
+        "resultado": 24
+      },
+      {
+        "fator": 3,
+        "resultado": 36
+      },
+      {
+        "fator": 4,
+        "resultado": 48
+      },
+      {
+        "fator": 5,
+        "resultado": 60
+      },
+      {
+        "fator": 6,
+        "resultado": 72
+      },
+      {
+        "fator": 7,
+        "resultado": 84
+      },
+      {
+        "fator": 8,
+        "resultado": 96
+      },
+      {
+        "fator": 9,
+        "resultado": 108
+      },
+      {
+        "fator": 10,
+        "resultado": 120
+      }
+    ]
+  },
+  {
+    "numero": 13,
+    "titulo": "Tabuada do 13",
+    "nivel": "Avançado",
+    "quantidade": 10,
+    "descricao": "Pratique a multiplicação por 13.",
+    "operacoes": [
+      {
+        "fator": 1,
+        "resultado": 13
+      },
+      {
+        "fator": 2,
+        "resultado": 26
+      },
+      {
+        "fator": 3,
+        "resultado": 39
+      },
+      {
+        "fator": 4,
+        "resultado": 52
+      },
+      {
+        "fator": 5,
+        "resultado": 65
+      },
+      {
+        "fator": 6,
+        "resultado": 78
+      },
+      {
+        "fator": 7,
+        "resultado": 91
+      },
+      {
+        "fator": 8,
+        "resultado": 104
+      },
+      {
+        "fator": 9,
+        "resultado": 117
+      },
+      {
+        "fator": 10,
+        "resultado": 130
+      }
+    ]
+  },
+  {
+    "numero": 14,
+    "titulo": "Tabuada do 14",
+    "nivel": "Avançado",
+    "quantidade": 10,
+    "descricao": "Pratique a multiplicação por 14.",
+    "operacoes": [
+      {
+        "fator": 1,
+        "resultado": 14
+      },
+      {
+        "fator": 2,
+        "resultado": 28
+      },
+      {
+        "fator": 3,
+        "resultado": 42
+      },
+      {
+        "fator": 4,
+        "resultado": 56
+      },
+      {
+        "fator": 5,
+        "resultado": 70
+      },
+      {
+        "fator": 6,
+        "resultado": 84
+      },
+      {
+        "fator": 7,
+        "resultado": 98
+      },
+      {
+        "fator": 8,
+        "resultado": 112
+      },
+      {
+        "fator": 9,
+        "resultado": 126
+      },
+      {
+        "fator": 10,
+        "resultado": 140
+      }
+    ]
+  },
+  {
+    "numero": 15,
+    "titulo": "Tabuada do 15",
+    "nivel": "Avançado",
+    "quantidade": 10,
+    "descricao": "Pratique a multiplicação por 15.",
+    "operacoes": [
+      {
+        "fator": 1,
+        "resultado": 15
+      },
+      {
+        "fator": 2,
+        "resultado": 30
+      },
+      {
+        "fator": 3,
+        "resultado": 45
+      },
+      {
+        "fator": 4,
+        "resultado": 60
+      },
+      {
+        "fator": 5,
+        "resultado": 75
+      },
+      {
+        "fator": 6,
+        "resultado": 90
+      },
+      {
+        "fator": 7,
+        "resultado": 105
+      },
+      {
+        "fator": 8,
+        "resultado": 120
+      },
+      {
+        "fator": 9,
+        "resultado": 135
+      },
+      {
+        "fator": 10,
+        "resultado": 150
+      }
+    ]
+  }
+]
